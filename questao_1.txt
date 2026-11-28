@@ -1,0 +1,6 @@
+1.a O que é um tipo de dados?
+R: É a natureza ou a classificação do dado
+
+1.b Para que servem os tipos?
+R: Para caracterizar os dados em termos de seus tamanhos no espaço de memória,
+evitar entradas inválidas, otimizar o desempenho e documentar o código.

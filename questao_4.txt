@@ -1,0 +1,50 @@
+4.1 Qual é a diferença entre tipagem estática e dinâmica?
+R: A tipagem estática acontece antes da execução do programa,
+e a variável que recebe o seu tipo geralmente o mantém
+até o final do código. Já a tipagem dinâmica acontece durante a
+execução do programa, e a variável que recebe o seu tipo pode
+vir a receber outro tipo enquanto o código está sendo executado.
+
+4.2 Dê exemplos de linguagens que usem tipagem estática e exemplos de 
+linguagens que usem tipagem dinâmica.
+R: Estática: C, C++, Java
+   Dinâmica: Python, JavaScript, PHP
+
+4.3 Por quê uma linguagem com tipagem estática é tipicamente mais rápida 
+do que uma com tipagem dinâmica? Justifique usando um exemplo.
+R: Por que a tipagem estática permite que o compilador conheça
+os dados e os seus tipos antes de realizar as operações do código,
+enquanto na tipagem dinâmica o interpretador precisa processar
+cada mudança de tipagem de 1 variável ao longo do programa antes
+de realizar qualquer operação.
+
+Ex: (soma de inteiros a e b)
+Em C:
+
+#include <stdio.h>
+
+int main(){
+ int a = 3, b = 5, soma;
+ soma = a + b;
+ printf("%d", soma);
+}
+
+o compilador vai ler a e b como inteiros,
+e vai poder realizar a operação de forma rápida, pois
+sabe que são inteiros e são compatíveis.
+
+Em python:
+
+a = 3
+b = 5
+
+soma = a + b
+print(soma)
+
+antes de realizar a operação dentro da variável soma, o interpretador
+precisa analisar se a e b são inteiros, e não outros tipos de 
+variáveis que gerariam uma incompatibilidade, o que acarreta um
+custo extra de processamento.
+
+*/
+

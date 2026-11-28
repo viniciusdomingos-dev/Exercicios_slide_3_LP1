@@ -1,0 +1,50 @@
+3.
+
+- Crie um vetor para guardar 50 temperaturas:
+   int temps[50];
+- As temperaturas variam entre -100 e 100.
+- Leia as 50 temperaturas para o vetor
+- Calcule a média das temperaturas no vetor
+- Exiba a quantidade de leituras acima da média calculada
+- Em vez de int, use o tamanho mais econômico (Mas lembre-se 
+que o "%d" do scanf só funciona com o tipo int.)
+
+Código: 
+
+#include <stdio.h>
+
+#define TAM 50
+
+int main(){
+ signed char temps[TAM]; // signed char é mais econômico, ocupando 1 byte na memória
+ int temp;
+ double soma = 0;
+ float media;
+ int quant_acima = 0;
+
+ for (int i = 0; i < TAM; i++){
+  printf("\nDigite o valor da temp %d: \n", i + 1);
+  scanf("%d", &temp);
+  temps[i] = temp;
+ }
+
+ for(int i = 0; i < TAM; i++){
+  soma += temps[i];
+ }
+ 
+ media = (soma / TAM);
+
+ for(int i = 0; i < TAM; i++){
+  if (temps[i] > media){
+    quant_acima += 1;
+  }
+ }
+ 
+
+printf("\nSoma: %.0lf\n", soma);
+printf("\nMedia: %.2f\n", media);
+printf("\nQuant acima da media: %d\n", quant_acima);
+
+
+return 0;
+}

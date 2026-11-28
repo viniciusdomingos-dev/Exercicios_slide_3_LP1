@@ -1,0 +1,22 @@
+2. Considere o programa a seguir:
+
+#include <stdio.h>
+void main (void) {
+    printf("Soma = %d\n", 100-"10");
+}
+
+2.a O que você espera que aconteça ao compilar o programa? Por quê?
+R: Vai gerar um erro, porque não se pode realizar operações entre
+tipos numéricos e string(ponteiro para caractere char *).
+
+2.b Quais são os tipos dos operandos na operação de subtração?
+R: Um é int inteiro, e o outro é char* (ponteiro para caractere / string literal).
+
+2.c Transcreva a mensagem de erro de compilação e a explique.
+R: 
+error: invalid operands to binary - (have 'int' and 'char *')
+     printf("Soma = %d\n", 100-"10");
+
+Como foi dito, pela tentativa de realizar uma subtração entre um
+inteiro (int) e uma string (char *), o terminal gerou um erro, pois são 
+operandos inválidos e incompatíveis para essa operação.
